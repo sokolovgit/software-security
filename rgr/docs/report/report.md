@@ -6,7 +6,7 @@ subtitle: Варіант 19 – OWASP Juice Shop, профіль автенти�
 author: Соколов О. В.
 course: IV
 group: ІП-33
-teacher: Соколовський В.
+teacher: Соколовський В. В.
 year: 2026
 logo: assets/kpi-logo.png
 toc: true
